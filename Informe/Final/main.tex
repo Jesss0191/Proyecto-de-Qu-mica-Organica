@@ -1,0 +1,246 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc} 
+\usepackage[margin=2.5cm, top=2.5cm]{geometry}
+\usepackage[spanish]{babel}
+\usepackage{fancyhdr, graphicx, parskip}
+\usepackage{mathptmx} 
+\usepackage{graphicx}
+\usepackage{url}
+
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headsep}{0.5cm} 
+\renewcommand{\headrulewidth}{0.4pt} 
+
+\fancyhead[L]{Ingeniería Ambiental, FAMARENA-UD}
+\fancyhead[R]{QUIMORG 2026-III}
+\usepackage[backend=biber, style=chem-acs, biblabel=parens]{biblatex}
+\addbibresource{references.bib}
+\begin{document}
+
+
+\twocolumn[{
+\noindent Research Article
+\begin{center}
+    \vspace{0.5cm}
+    {\Large \textbf{Propiedades, análisis y obtención de reacciones de compuestos orgánicos halogenados.}}\\[0.4cm]
+    J. Mejía$^{1}$, V. Cardenal$^{2}$, L.  Espinosa$^{3}$, S. Salcedo$^{4}$, J. Rivera$^{5}$\\
+    \vspace{0.5cm}
+    \textit{$^1$Facultad de Medio Ambiente y Recursos Naturales, Universidad Distrital Francisco José de Caldas, Bogotá D.C., Colombia}\\
+    \textit{$^2$Facultad de Medio Ambiente y Recursos Naturales, Universidad Distrital Francisco José de Caldas, Bogotá D.C., Colombia}\\
+    \textit{$^3$Facultad de Medio Ambiente y Recursos Naturales, Universidad Distrital Francisco José de Caldas, Bogotá D.C., Colombia}\\
+    \textit{$^4$Facultad de Medio Ambiente y Recursos Naturales, Universidad Distrital Francisco José de Caldas, Bogotá D.C., Colombia}\\
+    \textit{$^5$Facultad de Medio Ambiente y Recursos Naturales, Universidad Distrital Francisco José de Caldas, Bogotá D.C., Colombia}
+\end{center}
+
+\vspace{0.1cm}
+
+\section*{Resumen}
+\noindent \textit{El presente proyecto tuvo como propósito recopilar, comparar y analizar las propiedades de diez compuestos halogenados, así como diez de sus reacciones y obtenciones, utilizando para ello la plataforma CAS-Scifinder en donde se tomaron las propiedades del reactivo correspondiente. La metodología consistió en cuatro etapas: la organización de todos los datos en una tabla de Excel, la generación de graficas comparativas en Google colab para identificar las tendencias entre las propiedades, el almacenamiento de datos y códigos en un repositorio de GitHub y, por último, una presentación en power BI que contuviera toda la información en conjunto con contenido interactivo para mejor lectura.}
+
+\vspace{0.3cm}
+\noindent \textbf{Palabras clave} halogenos, propiedades, análisis, reacciones.
+
+\vspace{1cm}
+}]
+
+\section{INTRODUCCIÓN}
+\noindent{La presente investigación se fundamenta en la recopilación, procesamiento y análisis riguroso de información toxicológica y fisicoquímica obtenida a través de la plataforma CAS-SciFinder. A partir de estos datos, organizados principalmente en una tabla de Excel y analizados mediante gráficas creadas con herramientas de programación como Google Colab, se examinaron las tendencias estructurales de diez compuestos halogenados, así como las características termodinámicas y cinéticas de sus principales vías de obtención y transformación química.
+
+Mediante este estudio cabe resaltar que el análisis de los halógenos y sus correspondientes rutas de reacción y obtención son fundamentales dentro de la química orgánica, ya que permite comprender la reactividad, las propiedades fisicoquímicas y el comportamiento ambiental de estas sustancias. Los compuestos halogenados que incluyen derivados alquílicos, arílicos y acílicos exhiben una amplia variedad de interacciones intermoleculares influenciadas directamente por la naturaleza del halógeno y la estructura de la cadena carbonada, lo que hace referencia a la variación de magnitudes como el peso molecular, la densidad, los puntos de fusión y ebullición, la solubilidad en agua y la presión de vapor.
+
+Asimismo, se incorpora un análisis estadístico y comparativo de los parámetros que rigen los procesos sintéticos, tales como el tipo de reacción predominante (con un marcado predominio de las reacciones de sustitución nucleofílica) y la influencia del medio de reacción (ácido, básico o neutro) sobre la viabilidad y el rendimiento de los procesos químicos. El propósito principal de este estudio es correlacionar las propiedades fisicoquímicas moleculares con las condiciones experimentales de síntesis y reactividad, estableciendo patrones claros de comportamiento termodinámico que faciliten la predicción de propiedades en familias orgánicas afines.}
+
+\section{REVISIÓN LITERATURA}
+Los compuestos halogenados son muy estudiados en la química orgánica, porque el halógeno cambia las propiedades de la molécula. La electronegatividad del átomo define qué tan polar es el enlace carbono-halógeno, mientras que su tamaño y su polarizabilidad aumentan en sentido contrario. El momento dipolar depende de qué tan polar es cada enlace y de la forma de la molécula: en el tetracloruro de carbono, la forma tetraédrica cancela los dipolos y la molécula es apolar, aunque tenga cuatro enlaces polares. El grado de sustitución también influye, en algunos compuestos (clorometano, diclorometano, cloroformo y tetracloruro de carbono), a más átomos de cloro aumentan la masa, la densidad y el punto de ebullición, y baja la solubilidad en agua porque la molécula es cada vez más hidrofóbica.
+En la reactividad, los haluros de alquilo están sobre todo en reacciones de sustitución nucleofílica y de eliminación y los haluros de acilo derivan de ácidos carboxílicos y reaccionan con mucha facilidad con nucleófilos, por lo que se usan para acilar y obtener ésteres, amidas y otros compuestos.
+
+\noindent Las propiedades que se usaron, se recogen de bases de datos especializadas en forma de tablas como el CAS- Scifinder, que reúne todos los datos con las reacciones y obtenciones, condiciones y catalizadores o solventes. 
+Se han creado distintos métodos que incluyen herramientas de visualización que ayudan a exportar gran cantidad de datos de forma fácil. Por eso, para este proyecto se juntaron distintos códigos y plataformas que generan modelos dinámicos con los que la persona que los desee observar pueda exportarlos y agregar filtros y demás cosas.
+
+\section{METODOLOGÍA}
+\noindent{El desarrollo de este proyecto se realizó por cuatro etapas principales: recolección y organización de datos, análisis gráfico, desarrollo de codigos en un repositorio de GitHub y la unión de los datos en una presentación de Power BI. 
+
+\textbf {3.1 Recolección y organización de datos:} Se hizo una busqueda en la plataforma CAS-Scifinder de donde se sacaron las propiedades fisicas de diez compuestos halogenados (clorometano, diclorometano, cloroformo, tetracloruro de carbono, cloruro de formilo, bromoetano, fluoroetano, fluoruro de acetilo, bromuro de acetilo y bromociclohexano.)  Así mismo, se identificaron diez reacciones en las que nuestro compuesto participaba como reactante y diez obtenciones en las que se puede generar como producto, registrando variables como catalizadores, reactivos, solventes, temperatura, entre otros. Finalmente, toda la información se agrupo en una base de datos en Microsoft excel, lo que permitió organizar de manera mas sencilla los datos para su análisis.
+
+\textbf {3.2 Análisis gráfico:} A partir de la base de datos de excel, se elaboraron gráficas comparativas entre propiedades(Peso molecular vs Densidad, Punto de ebullición vs Punto de fusión, pka reacciones vs pka obtenciones, Presión de vapor reacciones vs Presión de vapor obtenciones, Punto de ebullición en los compuestos vs cloroformo, Punto de fusión en los compuestos vs cloroformo.),y otras graficas con propiedades más definidas en sus reacciones y obtenciones (solubilidad en agua, mapa de calor, tipos de reacciones en las obtenciones y las reacciones, y los medios en los que se presentan) con el fin de identificar de manera visual  el comportamiento y las tendencias que se asocian a cada uno de los tipos de halogenos.
+
+\textbf {3.3 Repositorio en GitHub:} Se usó como el espacio central de trabajo del grupo para desarrollar y organizar el proyecto de forma colaborativa. En el repositorio se guardó cada entregable (la tabla de datos en Excel, las gráficas y el notebook de Colab, el informe en LaTeX y el archivo de Power BI), junto con la rúbrica y el enunciado en una carpeta de documentos. Cada carpeta se dividió en una parte de proceso y otra final, de modo que las versiones sucesivas de la tabla de datos (de la V1 a la V12) y los avances del informe y de las gráficas quedaron registrados y se pueden consultar o recuperar. El historial de casi 70 commits permite ver qué aportó cada uno de los cinco integrantes y cuándo, y evita que el trabajo se pierda o se sobrescriba al editar entre varias personas. El README documenta la descripción del proyecto, los objetivos, la metodología, el reparto de responsabilidades y las fechas, y un GitHub Project sirvió para organizar y asignar las tareas.
+
+\textbf {3.4 Presentación Power BI:} Para la presentación, se hizo esta propuesta visual con el fin de explorar y mostrar los resultados de forma mas dinámica a partir de la base da datos con la información de CAS-Scifinder. Para su construcción, se combinó el código HTML con las herramientas de la plicación, así se logró la creación de modelos dinámicos de manera que a cada uno de los gráficos se le puede escoger un filtro y se actualizará de manera inmediata.
+
+\section{\resizebox{0.85\linewidth}{!}{RESULTADOS Y DISCUSIÓN}}
+\noindent{Mediante el análisis de los datos recopilados a través del CAS-SciFinder, organizados en hojas de cálculo y visualizados en programaciones de graficas realizadas en Colad, se establecio correlaciones directas entre la estructura molecular de los compuestos halogenados y su comportamiento termodinámico y reactivo.
+
+\textbf {4.1. Propiedades Fisicoquímicas y Tendencias Termodinámicas:} 
+
+\noindent{Las propiedades fisicoquímicas evaluadas en los diez compuestos halogenados seleccionados muestran una dependencia estrecha con el peso molecular, la polaridad y la naturaleza del halógeno presente. A través de las matrices de correlación y los gráficos comparativos, se identificó un comportamiento ascendente en el peso molecular y la densidad, los cuales presentan una fuerte correlación lineal positiva (r=0.73), reflejando el incremento en la masa atómica al descender en el grupo de los halógenos o al aumentar el grado de sustitución halógena en la cadena carbonada.}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Comparacion_Pm_D.jpeg}
+    \caption{Comparación entre el Peso molecular y la Densidad en compuestos halogenados.}
+    \label{fig:Comparacion_Pm_D}
+\end{figure}
+\vspace{0.1ex}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{P.E._P.F..jpeg}
+    \caption{Comparación de Punto de ebullición y Punto de fusión.}
+    \label{fig:P.E._P.F.}
+\end{figure}
+\newpage
+\noindent{Asimismo, el análisis de los puntos de ebullición y fusión evidencia variaciones notorias en comparación con el estándar de referencia (Cloroformo, 61.2°C y -63.2°C respectivamente). Compuestos livianos como el fluoroetano y el clorometano presentan puntos de ebullición significativamente más bajos (-37.55°C y -23.7°C respectivamente), condicionados por fuerzas intermoleculares débiles de tipo dipolo-dipolo y London. En contraste, compuestos de mayor peso molecular y simetría estructural, como el bromociclohexano (166°C), experimentan un incremento sustancial en su punto de ebullición debido a la mayor superficie de contacto molecular y polarizabilidad de la nube electrónica.}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Mapa de Calor.jpeg}
+    \caption{Mapa de calor de correlación entre propiedades.}
+    \label{fig:Mapa de Calor}
+\end{figure}
+\newpage
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{P.E._61.2°C.jpeg}
+    \caption{Punto de ebullición de cada compuesto comparado con Cloroformo ($61.2\ \text{°C}$).}
+    \label{fig:P.E._61.2°C}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{P.E._-63.2°C.jpeg}
+    \caption{Punto de fusión de cada compuesto comparado con Cloroformo ($-63.2\ \text{°C}$).}
+    \label{fig:P.E._-63.2°C}
+\end{figure}
+
+\noindent{En cuanto a la solubilidad en agua y el momento dipolar, la distribución de los datos muestra que los compuestos con momentos dipolares elevados (como el diclorometano con 9.6 D) exhiben una mayor afinidad acuosa en comparación con los perhalogenados de baja polaridad, tales como el tetracloruro de carbono (μ=0.295 D).}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Solubilidad.jpeg}
+    \caption{Distribución de Solubilidad en agua.}
+    \label{fig:Solubilidad}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{pKa y Presión de vapor.jpeg}
+    \caption{pKa y Presión de vapor: Reacciones vs Obtenciones.}
+    \label{fig:pKa y Presión de vapor}
+\end{figure}
+\newpage
+
+\textbf {4.2. Análisis de Vías de Obtención y Reacciones Químicas:}
+
+\noindent{El estudio estadístico de los registros de n=100 para reacciones y n=100 para obtenciones demuestra un claro predominio de las vías de sustitución nucleofílica, las cuales representan el $44\%$ de las reacciones y el $52\%$ de los procesos de obtención. Esto se debe a la facilidad con la que el átomo de halógeno actúa como grupo saliente debido a su electronegatividad y es desplazado por diversas especies nucleofílicas en condiciones controladas.}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Reacciones.jpeg}
+    \caption{Tipos de reacción - Reacciones.}
+    \label{fig:Reacciones}
+\end{figure}
+\newpage
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Obtenciones.jpeg}
+    \caption{Tipos de reacción - Obtenciones.}
+    \label{fig:Obtenciones}
+\end{figure}
+
+\noindent{Adicionalmente, el gráfico de distribución de frecuencias por medio de reacción revelan que los procesos sintéticos ocurren principalmente en medio ácido ($61\%$ en obtenciones y $30\%$ en reacciones) y medio neutro ($32\%$ a $34\%$), lo que resalta la necesidad de catalizadores ácidos o protonaciones previas para polarizar los enlaces carbono halógeno y favorecer la reactividad. Variables termodinámicas complementarias, como el comportamiento del pKa y la presión de vapor evaluados mediante diagramas de violín, confirman que las rutas de obtención operan bajo un rango de presiones y constantes de disociación más amplio y diversificado que las transformaciones posteriores de los reactivos.}
+
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.3}
+    
+    \label{tab:parametros}
+    \begin{tabular}{|p{1.8cm}|p{1.4cm}|p{1.4cm}|p{2.2cm}|}
+        \hline
+        \centering \textbf{Parámetro / Métrica} & \centering \textbf{Reacciones ($n=100$)} & \centering \textbf{Obtenciones ($n=100$)} & \centering \textbf{Tendencia Principal} \tabularnewline \hline
+        \centering Sustitución Nucleofílica (\%) & \centering 44\% & \centering 52\% & \centering Mecanismo sintético predominante \tabularnewline \hline
+        \centering Medio Ácido (\%) & \centering 30\% & \centering 61\% & \centering Mayor incidencia de catálisis ácida \tabularnewline \hline
+        \centering Medio Neutro (\%) & \centering 34\% & \centering 32\% & \centering Estabilidad operativa intermedia \tabularnewline \hline
+        \centering Medio Básico (\%) & \centering 32\% & \centering 7\% & \centering Relevancia en O-alquilaciones específicas \tabularnewline \hline
+    \end{tabular}
+    \caption{Resumen comparativo de las condiciones de reacción y obtención en los compuestos halogenados evaluados.}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]{Medio de reacción.jpeg}
+    \caption{Medio de reacción - Reacciones y Obtenciones ($n = 100$).}
+    \label{fig:Medio de reacción}
+\end{figure}
+
+\section{\resizebox{0.9\linewidth}{!}{CONCLUSIONES Y PERSPECTIVA}}
+
+\begin{itemize}
+    \item Se demostró una fuerte correlación lineal positiva entre el peso molecular y el punto de ebullición ($r = 0.88$), así como entre el peso molecular y la densidad ($r = 0.73$). El incremento en la masa atómica del halógeno y el grado de polihalogenación intensifican las fuerzas de dispersión de London, elevando sustancialmente las temperaturas de transición de fase desde compuestos gaseosos livianos como el fluoroetano ($-37.55\ \text{°C}$) hasta líquidos densos y de alto punto de ebullición como el bromociclohexano ($166\ \text{°C}$).  
+\end{itemize}
+\begin{itemize}
+    \item El momento dipolar ($\mu$) exhibe una correlación moderada con la solubilidad en agua ($r = 0.59$). Los derivados halogenados asimétricos con mayor polaridad neta (como el diclorometano, $\mu = 9.6\ \text{D}$) presentan mayor afinidad por solventes polares, mientras que las estructuras simétricas totalmente sustituidas (como el tetracloruro de carbono, $\mu = 0.295\ \text{D}$) muestran una baja polaridad y un comportamiento termodinámico dominado por su simetría molecular.
+\end{itemize}
+\begin{itemize}
+    \item mediante el análisis se evidencio que la sustitución nucleofílica es la vía de transformación predominante tanto en las reacciones de los compuestos halogenados ($44\%$) como en sus procesos de obtención ($52\%$), ratificando su versatilidad como electrófilos gracias a la polarización del enlace carbono halógeno y a la estabilidad de los haluros como grupos salientes. Asimismo, la viabilidad de estas rutas sintéticas se encuentra fuertemente condicionada por el medio de reacción; mientras que las obtenciones ocurren generalmente en medio ácido ($61\%$) para favorecer la protonación de precursores, las reacciones posteriores se distribuyen de manera equilibrada entre medios neutros ($34\%$), básicos ($32\%$) y ácidos ($30\%$).
+\end{itemize}
+
+\noindent{La integración de bases de datos químicas como CAS-SciFinder, con herramientas computacionales de análisis estadístico (Python/Google Colab) y visualización interactiva (Power BI) constituye una metodología replicable para la predicción de propiedades termodinámicas. Como trabajo futuro, se recomienda ampliar el conjunto de datos hacia otros compuestos y evaluar parámetros como persistencia ambiental y potencial de agotamiento de ozono) para complementar la caracterización fisicoquímica.}
+
+\section{DECLARACIÓN}
+\textbf{Conflicto de interés:} Todos los autores de este proyecto declaramos que no existió ni existe algún tipo de conflicto de interés en relación con lo hecho durante el proceso del trabajo y sus actividades previas.
+
+\textbf{Contribución de los Autores:}
+J. Mejia: curación de datos, investigación, administración del proyecto, redacción-revisión y edición y supervisión.
+
+V. Cardenal :  investigación, curación de datos, administración de proyecto, metodología, redacción de borrador original y recursos.
+
+L. Espinosa:  investigación, curación de datos, análisis formal, redacción del borrador original, software, administración del proyecto, supervisión y recursos.
+
+S. Salcedo: investigación, curación de datos, visualización, administración del proyecto y recursos.
+
+J. Rivera:  investigación, curación de datos, visualización, administración del proyecto, supervisión y recursos.
+
+
+
+\begin{thebibliography}{99}
+
+\bibitem{libretexts} 
+Chemistry LibreTexts. (s. f.). \textit{Group 17: The halogens}. \url{https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Group/Group_17%3A_The_Halogens}
+
+\bibitem{uvq} 
+Universidad Virtual de Quilmes. (s. f.). Compuestos halogenados. \textit{Química II}. \url{https://static.uvq.edu.ar/mdm/quimica2/unidad-3.html}
+
+\bibitem{tecam} 
+TECAM. (s. f.). \textit{Compuestos halogenados}. \url{https://tecamgroup.com/es/tratamiento-de-emisiones/compuestos_halogenados/}
+
+\bibitem{dusza2025} 
+Dusza, D.; Pokora, M.; Ji, L.; Paneth, P. Theoretical investigation of F430-catalyzed dehalogenation of chloro-alkanes. A comprehensive DFT benchmark. \textit{Phys. Chem. Chem. Phys.} \textbf{2025}, \textit{27} (27), 14217–14228. \url{https://doi.org/10.1039/d4cp04500a}
+
+\bibitem{cas1} 
+CAS. (s. f.). \textit{SciFinder-n: Substance search}. Chemical Abstracts Service. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/substance/6afa851edd6bb34885dbdf1e/1}
+
+\bibitem{cas2} 
+Chemical Abstracts Service. (s. f.). \textit{SciFinder-n: Reaction search}. CAS. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/reaction/6afa85d7dd6bb34885dbebe8/1}
+
+\bibitem{cas3} 
+Chemical Abstracts Service. (s. f.). \textit{SciFinder-n: Substance search}. CAS. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/substance/6afa862ddd6bb34885dbf0f2/1}
+
+\bibitem{cas4} 
+Chemical Abstracts Service. (s. f.). \textit{SciFinder-n: Reaction search}. CAS. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/reaction/6afa863add6bb34885dbf1bc/1}
+
+\bibitem{cas5} 
+Chemical Abstracts Service. (s. f.). \textit{SciFinder-n: Reaction search}. CAS. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/reaction/6afa867bdd6bb34885dbf52e/1}
+
+\bibitem{cas6} 
+Chemical Abstracts Service. (s. f.). \textit{SciFinder-n: Substance search}. CAS. \url{https://scifinder-n-cas-org.bdigital.udistrital.edu.co/search/substance/6afa8698dd6bb34885dbf656/1}
+
+\bibitem{atsdr} 
+Agencia para Sustancias Tóxicas y el Registro de Enfermedades (ATSDR). (s. f.). Resúmenes de salud pública: Cloroformo. \textit{Centros para el Control y la Prevención de Enfermedades (CDC)}. \url{https://www.atsdr.cdc.gov/es/toxfaqs/es_tfacts6.html}
+
+\end{thebibliography}
+
+
+\printbibliography[title={Referencias}]
+\end{document}
